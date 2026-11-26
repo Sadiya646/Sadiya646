@@ -4,9 +4,9 @@
 
 # Hi 👋, I'm Sadiya Tasnim
 
-### Aspiring Web Developer
+### Full Stack Web Developer
 
-**Learning • Building • Improving**
+**Next.js • TypeScript • Node.js • Express.js • MongoDB**
 
 </div>
 
@@ -14,29 +14,38 @@
 
 ## 👩‍💻 About Me
 
-I'm a Computer Science and Engineering student who is passionate about **Web Development**.
-Currently, I'm learning and improving my skills in modern web technologies by building projects and practicing regularly.
+I'm a Computer Science and Engineering undergraduate at **Southeast University** and a **Full Stack Web Developer** focused on building end-to-end, production-ready web applications.
 
-I enjoy turning ideas into simple, responsive, and user-friendly websites.
-My goal is to continuously learn, build real-world projects, and grow as a web developer.
+I specialize in architecting responsive interfaces with **Next.js, React, and TypeScript**, paired with scalable backends powered by **Node.js, Express.js, and MongoDB**. From role-based authentication and REST APIs to Stripe payment workflows, I enjoy turning complex ideas into reliable, user-friendly software.
+
+- 🔭 Currently building full-stack platforms with **Next.js (App Router)**, **Better Auth**, and **Stripe**
+- 💼 Open to **Full Stack Developer** and **Software Engineering Intern** opportunities
+- 🌐 Explore my portfolio at **[my-portfolio-theta-henna-23.vercel.app](https://my-portfolio-theta-henna-23.vercel.app/)**
 
 ---
 
-## 🚀 Currently
-
-- 🌱 I'm currently learning **Next.js**
-- 💻 I'm improving my **JavaScript** and **TypeScript** skills
-- 🛠️ I'm building projects with **Next.js & React.js**
-- 📚 I'm practicing modern web development and improving my coding skills
-- 🚀 I'm exploring how to build **responsive, scalable, and user-friendly web applications**
-  
-## 🛠️ Skills
+## 🛠️ Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,js,react,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,tailwind,nodejs,express,mongodb,html,css,git,github,vercel,netlify,postman,vscode" />
 
 </div>
+
+- **Frontend:** Next.js (App Router), React.js, TypeScript, JavaScript (ES6+), Tailwind CSS, Shadcn UI, DaisyUI
+- **Backend & Database:** Node.js, Express.js, MongoDB, Mongoose, RESTful APIs
+- **Auth, Payments & Services:** Better Auth (OAuth & MongoDB Adapter), JWT, Stripe Checkout & Webhooks, Resend, ImgBB
+- **Deployment & Tools:** Vercel, Netlify, Git, GitHub, Postman, VS Code
+
+---
+
+## 🚀 Featured Full-Stack Projects
+
+| Project | Description | Tech Stack | Live |
+| :--- | :--- | :--- | :--- |
+| **WedPlan** | Full-stack wedding & event planning marketplace with role-based vendor/customer dashboards, booking management, and Stripe subscription checkout. | Next.js, TypeScript, Tailwind CSS, Better Auth, MongoDB, Stripe | [Live Demo](https://wedplan-client-coral.vercel.app/) |
+| **BookNook** | Full-stack online library platform supporting book catalog management, borrowing workflows, and secure session/token authentication. | Next.js, Express.js, MongoDB, Better Auth, JWT | [Live Demo](https://booknook-pied.vercel.app/) |
+| **BazarDor** | Market price tracking web application featuring category filtering, product API integration, and Google/GitHub OAuth login. | Next.js, TypeScript, Tailwind CSS, Better Auth | [Live Demo](https://bazardor-blush.vercel.app/) |
 
 ---
 
@@ -44,8 +53,11 @@ My goal is to continuously learn, build real-world projects, and grow as a web d
 
 <div align="center">
 
+<a href="https://my-portfolio-theta-henna-23.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-Visit-0C969C?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+</a>
 
-<a href="https://www.linkedin.com/in/sadia-tasnim-5b6906294/">
+<a href="https://www.linkedin.com/in/sadiya-tasnim/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
 </a>
 
@@ -85,10 +97,8 @@ My goal is to continuously learn, build real-world projects, and grow as a web d
 
 <div align="center">
 
-### ✨ "Learning today, building tomorrow." ✨
+### ✨ "Designing clean interfaces, engineering scalable backends." ✨
 
 Thanks for visiting my profile! 😊
 
 </div>
-
-
