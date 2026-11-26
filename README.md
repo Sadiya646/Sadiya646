@@ -45,7 +45,7 @@ I specialize in architecting responsive interfaces with **Next.js, React, and Ty
 | :--- | :--- | :--- | :--- |
 | **WedPlan** | Full-stack wedding & event planning marketplace with role-based vendor/customer dashboards, booking management, and Stripe subscription checkout. | Next.js, TypeScript, Tailwind CSS, Better Auth, MongoDB, Stripe | [Live Demo](https://wedplan-client-coral.vercel.app/) |
 | **BookNook** | Full-stack online library platform supporting book catalog management, borrowing workflows, and secure session/token authentication. | Next.js, Express.js, MongoDB, Better Auth, JWT | [Live Demo](https://booknook-pied.vercel.app/) |
-| **BazarDor** | Market price tracking web application featuring category filtering, product API integration, and Google/GitHub OAuth login. | Next.js, TypeScript, Tailwind CSS, Better Auth | [Live Demo](https://bazardor-blush.vercel.app/) |
+| **BazarDor** | Market price tracking web application featuring category filtering, product API integration, and Google/GitHub OAuth login. | Next.js, TypeScript, Tailwind CSS, Better Auth | [Live Demo]([https://bazardor-blush.vercel.app/](https://bazardor-blush.vercel.app/)) |
 
 ---
 
